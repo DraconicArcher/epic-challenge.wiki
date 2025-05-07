@@ -22,7 +22,7 @@ Put them in bottles and bring them home.
 # Villagers
 
 ### Extra Villages
-Tons of extra Villages from Choice Theorem's Overhauled Villages and Better Villages.
+Tons of extra Villages from Choice Theorem's Overhauled Villages and Better Villages. Some are even Underground.
 
 ### Extra Professions
 Tons of extra Villager Professions, including custom ones unique to this modpack.
