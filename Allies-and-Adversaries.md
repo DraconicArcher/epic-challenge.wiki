@@ -43,4 +43,6 @@ New Illagers with new Illager structures.
 Every once in awhile you'll find a Village entirely populated by monsters. Purge it and make it your home?
 
 
-
+### Player Mobs
+Wait! I'm on Singlepleyer. Why are there other players attacking me?
+(Open the config file and add your friends)
